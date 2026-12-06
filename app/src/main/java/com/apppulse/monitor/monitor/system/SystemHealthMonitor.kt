@@ -47,13 +47,13 @@ class SystemHealthMonitor(
                 }
             }
             thermalListener = listener
-            powerManager.addThermalStatusChangedListener(listener)
+            powerManager.addThermalStatusListener(listener)
         }
     }
 
     fun stop() {
         thermalListener?.let {
-            powerManager.removeThermalStatusChangedListener(it)
+            powerManager.removeThermalStatusListener(it)
         }
         thermalListener = null
     }
