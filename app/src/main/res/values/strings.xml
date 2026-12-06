@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppPulse Monitor</string>
+    <string name="notification_channel_id">apppulse_monitor_channel</string>
+    <string name="notification_channel_name">Background Monitoring</string>
+</resources>

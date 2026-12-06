@@ -1,0 +1,2 @@
+-keep class com.apppulse.monitor.data.** { *; }
+-dontwarn okhttp3.**
